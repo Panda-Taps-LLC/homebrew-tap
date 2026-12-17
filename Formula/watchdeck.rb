@@ -1,29 +1,29 @@
-# Filled by scripts/tap-formula.sh from the verified checksums.txt of v0.2.0. Do not edit by hand.
+# Filled by scripts/tap-formula.sh from the verified checksums.txt of v0.3.0. Do not edit by hand.
 class Watchdeck < Formula
   desc "Every Claude Code session as a live map; turn a denial into a rule in one click"
   homepage "https://github.com/Panda-Taps-LLC/watchdeck"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Panda-Taps-LLC/watchdeck/releases/download/v0.2.0/watchdeck_0.2.0_darwin_arm64.tar.gz"
-      sha256 "a517061331836c86aa032abe157699e9d2c61443c40310a475b01b36539360c4"
+      url "https://github.com/Panda-Taps-LLC/watchdeck/releases/download/v0.3.0/watchdeck_0.3.0_darwin_arm64.tar.gz"
+      sha256 "b5272739bcbbca78f0a8145e580ede34e368ae4a24fcc627f69ebe383c7c8fdd"
     end
     on_intel do
-      url "https://github.com/Panda-Taps-LLC/watchdeck/releases/download/v0.2.0/watchdeck_0.2.0_darwin_amd64.tar.gz"
-      sha256 "34621a8755abe7cc174fecc1132f85f7999e1e21aefb88ed1ded2f51151a2e81"
+      url "https://github.com/Panda-Taps-LLC/watchdeck/releases/download/v0.3.0/watchdeck_0.3.0_darwin_amd64.tar.gz"
+      sha256 "d4a770d0d508e2805624479ddcced8dec856e04d1c90e4454425b1f15270e126"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Panda-Taps-LLC/watchdeck/releases/download/v0.2.0/watchdeck_0.2.0_linux_arm64.tar.gz"
-      sha256 "2218bf19e76892c1a31acf9d17d927747a55b612b98c01428268abf6f3024449"
+      url "https://github.com/Panda-Taps-LLC/watchdeck/releases/download/v0.3.0/watchdeck_0.3.0_linux_arm64.tar.gz"
+      sha256 "d6f5f7a8a52ed0d5a1081e4e816589c6000e7b053d4f6ab1765c6e94453b1d6b"
     end
     on_intel do
-      url "https://github.com/Panda-Taps-LLC/watchdeck/releases/download/v0.2.0/watchdeck_0.2.0_linux_amd64.tar.gz"
-      sha256 "1b73ad33a6d96719f1b1aad9ed14ee2fc29684463d92aa10f2a4e3e78d01cf3a"
+      url "https://github.com/Panda-Taps-LLC/watchdeck/releases/download/v0.3.0/watchdeck_0.3.0_linux_amd64.tar.gz"
+      sha256 "c2b5f9fc9f55df3595e922be3ab2b89356869fe3de97924af28b26cd2d83167c"
     end
   end
 
